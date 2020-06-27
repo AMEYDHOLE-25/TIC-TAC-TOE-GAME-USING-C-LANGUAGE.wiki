@@ -1,0 +1,16 @@
+      WELCOME TO THE WORLD 
+                 OF
+          "TIC-TAC-TOE" ! 
+
+
+
+Hi I am Amey ,
+
+Its my fist project on git hub,
+
+Many more projects to come,
+
+Hope I show some uniqueness through my programme .
+
+I have used C language in my first programme .
+Enjoy learning!
